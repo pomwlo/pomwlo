@@ -1,16 +1,17 @@
-## Hi there 👋
+# hiii 👋
 
-<!--
-**pomwlo/pomwlo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+im andy 🙈 <br>
+and i really like mango pomelo sago 🥭
 
-Here are some ideas to get you started:
+## 🧑‍💻 about me
+- 📚 student
+- ⚙️ c zig lua
+- 🐧 gentoo enjoyer
+- 🧠 self diagonosed adhd
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 currently
+- 😶‍🌫️ procrastinating
+
+## 🌐 find me
+- 💬 pomwlo @ everything
+- ✉️ hello@kafae.fyi
